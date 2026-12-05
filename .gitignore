@@ -1,0 +1,20 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Configuración y estado locales (viven fuera del proyecto)
+config.json
+status.json
+presence.log
+presence.pid
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
